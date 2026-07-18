@@ -1,0 +1,8 @@
+{
+  "name": "Hall",
+  "description": "Football research and bankroll-tracking terminal with dense, dark trading-desk interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

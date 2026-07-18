@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  :root {
+    --hall-accent: #0ea5e9;
+  }
+
+  body {
+    @apply bg-white text-gray-900 dark:bg-zinc-950 dark:text-zinc-200 antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Global Accent Color Utilities */
+  .bg-accent {
+    background-color: var(--hall-accent);
+  }
+  
+  .text-accent {
+    color: var(--hall-accent);
+  }
+  
+  .border-accent {
+    border-color: var(--hall-accent);
+  }
+  
+  .stroke-accent {
+    stroke: var(--hall-accent);
+  }
+  
+  .fill-accent {
+    fill: var(--hall-accent);
+  }
+
+  /* Ensure icons inherit accent if requested */
+  .icon-accent {
+    stroke: var(--hall-accent);
+    fill: none;
+  }
+  
+  .icon-accent-fill {
+    fill: var(--hall-accent);
+  }
+}
